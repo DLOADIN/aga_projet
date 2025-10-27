@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "180612564545",
+    "project_id": "todolists-52972",
+    "storage_bucket": "todolists-52972.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:180612564545:android:882cc16101b5a7a77768c0",
+        "android_client_info": {
+          "package_name": "com.example.aga_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKc579pOdG09dNymfSb_ZuBKsUJu9mq-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
